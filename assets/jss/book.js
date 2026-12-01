@@ -32,6 +32,12 @@ const sessions = {
     description:
       "A channeled connection with your spiritual team for guidance and clarity.",
   },
+  "psychism-2027-outlook-reading": {
+    title: "2027 Outlook Reading",
+    meta: "55 minutes • $111",
+    description:
+      "Get a clear, personalized look at the year ahead so you can plan, prepare, and move through 2027 with intention, insight, and confidence.",
+  },
 
   // MEDIUMSHIP
   "mediumship-direct": {
