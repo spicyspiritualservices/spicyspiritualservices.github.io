@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -7,30 +8,15 @@
   <link rel="stylesheet" href="assets/css/main.css">
 </head>
 
-<script>
-  document.addEventListener('scroll', () => {
-    const moon = document.querySelector('.moon');
-    const scrollY = window.scrollY;
-
-    const fadeStart = 0;
-    const fadeEnd = 300;
-
-    let opacity = 1 - (scrollY - fadeStart) / (fadeEnd - fadeStart);
-    opacity = Math.max(0, Math.min(1, opacity));
-
-    moon.style.opacity = opacity;
-    moon.style.transform = `translateY(${scrollY * -0.1}px)`;
-  });
-</script>
-
 <body>
 
-  <!-- NAV -->
+  <!-- NAVIGATION -->
   <header class="site-header">
     <nav class="nav">
       <a href="index.html">Home</a>
       <a href="about.html">About</a>
       <a href="Contact.html">Contact</a>
+      <a href="events.html">Events & Classes</a>
       <a href="book.html">Book a Session</a>
       <a href="index.html#gift-certificates">Gift Certificates</a>
       <a href="Termsandagreements.html">Terms & Agreements</a>
@@ -55,7 +41,7 @@
       <h1 class="hero-title">Welcome 💜 I’m Ruthie.</h1>
     </section>
 
-    <!-- INTRO SPLIT (PHOTO + SHORT TEXT) -->
+    <!-- INTRO SPLIT -->
     <section class="index-pair">
 
       <div class="intro-image">
@@ -64,9 +50,14 @@
 
       <div class="intro-text">
         <p>
-          If you’re craving clarity and honesty, you’re in the right place.
+          If you’re craving clarity and honesty,
+          you’re in the right place.
         </p>
-        <a href="https://discord.gg/MzskNDSRKA" class="discord-cta" target="_blank">
+
+        <a href="https://discord.gg/MzskNDSRKA"
+           class="discord-cta"
+           target="_blank"
+           rel="noopener noreferrer">
           Join the Discord Community
         </a>
       </div>
@@ -76,148 +67,279 @@
     <!-- FLOATING QUOTE -->
     <section class="floating-quote section-padded">
       <p class="floating-quote-text">
-        It’s the kind of clarity that feels like sitting with your bestie on FaceTime — someone who knows you, sees you, and isn’t afraid to lovingly call you forward.
+        It’s the kind of clarity that feels like sitting
+        with your bestie on FaceTime — someone who knows
+        you, sees you, and isn’t afraid to lovingly call
+        you forward.
       </p>
     </section>
 
     <!-- REVIEWS -->
     <section class="reviews section-padded">
+
       <h2 class="section-title">What clients say</h2>
 
       <div class="reviews-grid">
 
         <article class="review-card">
-          <p class="review-author">
-            “Ruthie has been such an amazing mentor! We first met on TikTok and I would ask her for readings. She was always spot on and held me to a standard I should’ve been holding myself to. With her help, I have gained confidence in myself and my abilities. As our friendship grew, she helped me figure out the path I needed to be on, and has now helped me become a Reiki practitioner. Her gifts are beautiful and her honesty is rare. I couldn’t have asked for a better mentor and friend in my life. If you’re thinking of booking with her, please do. You won’t regret it.”
+          <p class="review-text">
+            “Ruthie has been such an amazing mentor!
+            We first met on TikTok and I would ask her
+            for readings. She was always spot on and
+            held me to a standard I should’ve been
+            holding myself to. With her help, I have
+            gained confidence in myself and my abilities.
+            As our friendship grew, she helped me figure
+            out the path I needed to be on, and has now
+            helped me become a Reiki practitioner.
+            Her gifts are beautiful and her honesty is
+            rare. I couldn’t have asked for a better
+            mentor and friend in my life. If you’re
+            thinking of booking with her, please do.
+            You won’t regret it.”
           </p>
         </article>
 
         <article class="review-card">
           <p class="review-text">
-            “Ruthie has given me several readings and she has shared so much love and compassion in all of them. She’s been spot on with the information about my loved ones. She’s also done healing and spirit talks with me and she has been upfront and honest in such a loving way. She’s very knowledgeable about everything spiritual, and I would highly highly recommend her. She has a heart of gold. She’s one of the most caring people I have gotten to know and now consider a friend.”
+            “Ruthie has given me several readings and
+            she has shared so much love and compassion
+            in all of them. She’s been spot on with the
+            information about my loved ones. She’s also
+            done healing and spirit talks with me and
+            she has been upfront and honest in such a
+            loving way. She’s very knowledgeable about
+            everything spiritual, and I would highly
+            highly recommend her. She has a heart of
+            gold. She’s one of the most caring people
+            I have gotten to know and now consider
+            a friend.”
           </p>
         </article>
 
         <article class="review-card">
           <p class="review-text">
-            “I can not recommend Ruthie highly enough! I have had several readings with her… everything from psychic to mediumship to astrology to Reiki. She always shows the utmost respect for spirit and care for her clients. I have gone back to her multiple times because of the amazing quality of her readings, the kindness and acceptance in which she shows to everyone, and the beautiful connection she has with spirit. I have always left her space feeling calmer and more connected to spirit. She is wise beyond her years. If you are looking for someone to have a reading with, I highly encourage you to book with her. I am so grateful for her guidance and support.”
+            “I can not recommend Ruthie highly enough!
+            I have had several readings with her…
+            everything from psychic to mediumship to
+            astrology to Reiki. She always shows the
+            utmost respect for spirit and care for her
+            clients. I have gone back to her multiple
+            times because of the amazing quality of
+            her readings, the kindness and acceptance
+            in which she shows to everyone, and the
+            beautiful connection she has with spirit.
+            I have always left her space feeling calmer
+            and more connected to spirit. She is wise
+            beyond her years. If you are looking for
+            someone to have a reading with, I highly
+            encourage you to book with her. I am so
+            grateful for her guidance and support.”
           </p>
         </article>
 
       </div>
 
       <div class="reviews-more">
-        <a href="https://g.page/r/Ccq11EGTdKmoEBM/review" target="_blank">
+        <a href="https://g.page/r/Ccq11EGTdKmoEBM/review"
+           target="_blank"
+           rel="noopener noreferrer">
           Read more reviews on Google
         </a>
       </div>
+
     </section>
 
-    <!-- CTA -->
+    <!-- PRIVATE SESSION CTA -->
     <section class="cta section-padded">
-      <h2 class="section-title">Ready to book a session?</h2>
+
+      <h2 class="section-title">
+        Ready to book a session?
+      </h2>
+
       <div class="cta-button-wrapper">
-        <a href="book.html" class="primary-button">Book a Session</a>
+        <a href="book.html" class="primary-button">
+          Book a Session
+        </a>
       </div>
+
     </section>
 
-    
-<!-- GIFT CERTIFICATES -->
-<section id="gift-certificates" class="gift-section">
+    <!-- EVENTS, CLASSES & MENTORSHIP -->
+    <section class="mentorship-cta">
 
-  <div class="gift-decoration" aria-hidden="true">
-    ✧ ☾ ✦ ☽ ✧
-  </div>
-
-  <h2 class="section-title">Give the Gift of Clarity</h2>
-
-  <p class="gift-intro">
-    Some of the most meaningful gifts aren't things,
-    but experiences.
-  </p>
-
-  <p class="gift-description">
-    Give someone you love a moment of spiritual connection,
-    guidance and self-discovery.
-  </p>
-
-  <div class="gift-grid">
-
-    <!-- $50 GIFT CERTIFICATE -->
-    <article class="gift-card">
-
-      <div class="gift-visual">
-        <span class="gift-stars">✧ ☾ ✧</span>
-        <span class="gift-label">Gift Certificate</span>
-        <span class="gift-amount">$50</span>
-        <span class="gift-brand">Spicy Spiritual Services</span>
-      </div>
-
-      <h3>The Gift of Guidance</h3>
+      <h2>Ready to deepen your spiritual journey?</h2>
 
       <p>
-        A meaningful gift of spiritual guidance,
-        reflection and personal insight.
+        Explore. Evolve. Embody.
       </p>
-
-      <a href="https://app.acuityscheduling.com/catalog.php?owner=38371407&amp;action=addCart&amp;clear=1&amp;id=2345607"
-         class="gift-button"
-         target="_blank"
-         rel="noopener noreferrer">
-        Purchase $50 Gift
-      </a>
-
-    </article>
-
-    <!-- $100 GIFT CERTIFICATE -->
-    <article class="gift-card">
-
-      <div class="gift-visual">
-        <span class="gift-stars">✧ ☾ ✧</span>
-        <span class="gift-label">Gift Certificate</span>
-        <span class="gift-amount">$100</span>
-        <span class="gift-brand">Spicy Spiritual Services</span>
-      </div>
-
-      <h3>The Gift of Clarity</h3>
 
       <p>
-        An intentional gift of deeper connection,
-        spiritual exploration and self-discovery.
+        Spiritual growth is a journey of discovery,
+        connection and becoming more authentically
+        yourself.
       </p>
 
-      <a href="https://app.acuityscheduling.com/catalog.php?owner=38371407&amp;action=addCart&amp;clear=1&amp;id=2345608"
-         class="gift-button"
-         target="_blank"
-         rel="noopener noreferrer">
-        Purchase $100 Gift
-      </a>
+      <p>
+        Discover private mentorships, immersive group
+        classes, spiritual workshops and community
+        gatherings designed to support your growth,
+        confidence and self-discovery.
+      </p>
 
-    </article>
+      <p>
+        Whether you're just beginning your spiritual
+        journey or looking to deepen an existing
+        practice, there is space for you here.
+      </p>
 
-  </div>
+      <div class="cta-button-wrapper">
+        <a href="events.html" class="primary-button">
+          Explore Events & Classes
+        </a>
+      </div>
 
-  <p class="gift-note">
-    Digitally delivered · Perfect for any occasion
-  </p>
+      <p>
+        Not sure where to begin? Let's discover which
+        mentorship aligns with your individual journey.
+      </p>
 
-</section>
-<!-- END GIFT CERTIFICATES -->
+      <div class="cta-button-wrapper">
+        <a href="book.html" class="primary-button">
+          Book a Free Consultation
+        </a>
+      </div>
 
+    </section>
 
- <section class="mentorship-cta">
-  <h2>Looking for mentorship?</h2>
-  <p>Build a real relationship with your intuition, with support that actually meets you where you are.</p>
-  <a href="book.html" class="primary-button">Book a Free Consultation</a>
-</section>
-    
+    <!-- GIFT CERTIFICATES -->
+    <section id="gift-certificates" class="gift-section">
+
+      <div class="gift-decoration" aria-hidden="true">
+        ✧ ☾ ✦ ☽ ✧
+      </div>
+
+      <h2 class="section-title">
+        Give the Gift of Clarity
+      </h2>
+
+      <p class="gift-intro">
+        Some of the most meaningful gifts aren't things,
+        but experiences.
+      </p>
+
+      <p class="gift-description">
+        Give someone you love a moment of spiritual
+        connection, guidance and self-discovery.
+      </p>
+
+      <div class="gift-grid">
+
+        <!-- $50 GIFT CERTIFICATE -->
+        <article class="gift-card">
+
+          <div class="gift-visual">
+            <span class="gift-stars">✧ ☾ ✧</span>
+            <span class="gift-label">Gift Certificate</span>
+            <span class="gift-amount">$50</span>
+            <span class="gift-brand">
+              Spicy Spiritual Services
+            </span>
+          </div>
+
+          <h3>The Gift of Guidance</h3>
+
+          <p>
+            A meaningful gift of spiritual guidance,
+            reflection and personal insight.
+          </p>
+
+          <a href="https://app.acuityscheduling.com/catalog.php?owner=38371407&amp;action=addCart&amp;clear=1&amp;id=2345607"
+             class="gift-button"
+             target="_blank"
+             rel="noopener noreferrer">
+            Purchase $50 Gift
+          </a>
+
+        </article>
+
+        <!-- $100 GIFT CERTIFICATE -->
+        <article class="gift-card">
+
+          <div class="gift-visual">
+            <span class="gift-stars">✧ ☾ ✧</span>
+            <span class="gift-label">Gift Certificate</span>
+            <span class="gift-amount">$100</span>
+            <span class="gift-brand">
+              Spicy Spiritual Services
+            </span>
+          </div>
+
+          <h3>The Gift of Clarity</h3>
+
+          <p>
+            An intentional gift of deeper connection,
+            spiritual exploration and self-discovery.
+          </p>
+
+          <a href="https://app.acuityscheduling.com/catalog.php?owner=38371407&amp;action=addCart&amp;clear=1&amp;id=2345608"
+             class="gift-button"
+             target="_blank"
+             rel="noopener noreferrer">
+            Purchase $100 Gift
+          </a>
+
+        </article>
+
+      </div>
+
+      <p class="gift-note">
+        Digitally delivered · Perfect for any occasion
+      </p>
+
+    </section>
+
   </main>
 
   <!-- FOOTER -->
   <footer class="site-footer">
-    <p class="footer-text">© 2026 Spicy Spiritual Services — All rights reserved.</p>
+    <p class="footer-text">
+      © <span id="copyright-year">2026</span>
+      Spicy Spiritual Services — All rights reserved.
+    </p>
   </footer>
+
+  <!-- MOON ANIMATION -->
+  <script>
+    const moon = document.querySelector('.moon');
+
+    function updateMoon() {
+      if (!moon) return;
+
+      const scrollY = window.scrollY;
+      const fadeStart = 0;
+      const fadeEnd = 300;
+
+      let opacity =
+        1 - (scrollY - fadeStart) / (fadeEnd - fadeStart);
+
+      opacity = Math.max(0, Math.min(1, opacity));
+
+      moon.style.opacity = opacity;
+      moon.style.transform =
+        `translateY(${scrollY * -0.1}px)`;
+    }
+
+    document.addEventListener('scroll', updateMoon, {
+      passive: true
+    });
+
+    updateMoon();
+
+    // Automatically update the copyright year
+    document.getElementById('copyright-year').textContent =
+      new Date().getFullYear();
+  </script>
 
 </body>
 </html>
-
